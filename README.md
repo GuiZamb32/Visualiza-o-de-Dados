@@ -5,13 +5,13 @@
 
 ---
 
-## 🎯 Objetivo do Projeto
+##  Objetivo do Projeto
 
 O objetivo deste projeto é identificar visualizações de dados inadequadas ou enganosas encontradas na internet, analisar criticamente seus problemas estruturais e de comunicação com base em conceitos consagrados de *Data Visualization*, e desenvolver versões corrigidas e amplamente melhoradas utilizando códigos Python reproduzíveis.
 
 ---
 
-## 🧠 Conceitos Teóricos Aplicados
+##  Conceitos Teóricos Aplicados
 
 A análise crítica e a reformulação dos gráficos foram fundamentadas nos seguintes pilares:
 
@@ -24,7 +24,7 @@ A análise crítica e a reformulação dos gráficos foram fundamentadas nos seg
 
 ---
 
-## 🛠️ Tecnologias e Bibliotecas Utilizadas
+##  Tecnologias e Bibliotecas Utilizadas
 
 O projeto foi totalmente desenvolvido em ambiente de Notebooks Python, utilizando as seguintes ferramentas para manipulação e visualização de dados:
 
@@ -35,7 +35,7 @@ O projeto foi totalmente desenvolvido em ambiente de Notebooks Python, utilizand
 
 ---
 
-## 📊 Estrutura e Casos Analisados
+##  Estrutura e Casos Analisados
 
 O código está estruturado para reproduzir tanto a falha original (gráficos enganosos/ruins) quanto a solução ideal (gráficos melhorados), abordando casos reais conhecidos na literatura e na mídia:
 
@@ -45,7 +45,7 @@ O código está estruturado para reproduzir tanto a falha original (gráficos en
 
 ---
 
-## 📁 Arquivos Gerados pelo Script
+##  Arquivos Gerados pelo Script
 
 Ao executar o código-fonte, o script exporta automaticamente os seguintes painéis e imagens comparativas:
 * `grafico1_original.png` / `grafico1_melhorado.png`
@@ -56,7 +56,7 @@ Ao executar o código-fonte, o script exporta automaticamente os seguintes pain�
 
 ---
 
-## 🚀 Como Executar o Projeto
+##  Como Executar o Projeto
 
 1. Certifique-se de ter o Python e as dependências instaladas:
    ```bash
